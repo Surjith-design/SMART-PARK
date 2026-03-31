@@ -1,0 +1,18 @@
+{
+  "name": "iot-sensor-simulator",
+  "version": "1.0.0",
+  "description": "Simulates ESP32 with MQ135 and DHT11 sensors",
+  "main": "simulator.js",
+  "type": "module",
+  "scripts": {
+    "start": "node simulator.js",
+    "dev": "node simulator.js"
+  },
+  "keywords": ["iot", "esp32", "mq135", "dht11", "simulator"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.5.0",
+    "dotenv": "^16.3.1"
+  }
+}

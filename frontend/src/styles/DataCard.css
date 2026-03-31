@@ -1,0 +1,114 @@
+/* DataCard Component Styles */
+
+.data-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  min-height: 120px;
+}
+
+.data-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.data-card--good {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+}
+
+.data-card--moderate {
+  background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+}
+
+.data-card--unhealthy {
+  background: linear-gradient(135deg, #fd7e14 0%, #dc3545 100%);
+}
+
+.data-card--danger {
+  background: linear-gradient(135deg, #dc3545 0%, #721c24 100%);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 8px 16px rgba(220, 53, 69, 0.3);
+  }
+  50% {
+    box-shadow: 0 8px 24px rgba(220, 53, 69, 0.6);
+  }
+}
+
+.data-card__icon {
+  font-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.data-card__content {
+  flex: 1;
+  color: white;
+}
+
+.data-card__title {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.9;
+}
+
+.data-card__value {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.data-card__unit {
+  font-size: 18px;
+  margin-left: 8px;
+  opacity: 0.8;
+  font-weight: 400;
+}
+
+.data-card__description {
+  margin: 0;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .data-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    padding: 20px;
+    min-height: auto;
+  }
+
+  .data-card__icon {
+    width: 60px;
+    height: 60px;
+    font-size: 32px;
+  }
+
+  .data-card__value {
+    font-size: 24px;
+  }
+
+  .data-card__unit {
+    font-size: 14px;
+  }
+}
